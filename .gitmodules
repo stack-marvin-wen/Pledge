@@ -1,0 +1,3 @@
+[submodule "Pledge-Contract/lib/openzeppelin-contracts"]
+	path = Pledge-Contract/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
